@@ -4,6 +4,10 @@ Depolarda barkodları görüntüden otomatik tespit eden bir yapay zeka projesi.
 Model, Ultralytics **YOLO11n** üzerine barkod veri setiyle eğitildi ve bilgisayar
 kamerasından canlı olarak çalışır.
 
+![Modelin altı test görselindeki barkod tespitleri](docs/ornek-tespitler.jpg)
+
+*Modelin eğitimde görmediği test görsellerindeki çıktısı: eğik, elde tutulan, dikey, küçük, karmaşık arka planlı ve kavisli yüzeydeki barkodlar. Kutudaki sayı güven skorudur. Görseller: [Roboflow, Barcode Detection Test](https://universe.roboflow.com/sha1/barcode-detection-test-slny9), CC BY 4.0; tespit kutuları eklendi.*
+
 ## Sonuçlar
 
 `last640.pt` modelinin, eğitimde kullanılmayan test setindeki (277 görsel) başarımı:
